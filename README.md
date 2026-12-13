@@ -119,3 +119,4 @@ Use **Automate > Script editor**, write or paste the script, then choose **Run >
 QuPath is an open-source project maintained by the QuPath development team; QuPath and its logo are acknowledged as names of that project. Windows is a trademark of Microsoft Corporation. No affiliation with slide scanner vendors is implied.
 
 <!-- m:71bd029a5f -->
+
